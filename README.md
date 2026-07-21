@@ -96,20 +96,6 @@ Technical Competition
 
 ---
 
-# 📄 Research
-
-## 🛡️ Yuno AI
-
-**A Secure Pre-Prompt Framework for Preventing Sensitive Data Leakage and Malicious Code in AI-Assisted Development**
-
-Yuno AI acts as a security layer between users and Generative AI systems. It detects sensitive information, analyzes externally sourced or AI-generated code for security risks, assigns contextual risk scores, and sanitizes prompts before they reach Large Language Models, creating a safer AI-assisted development environment.
-
-**Keywords**
-
-`LLMs` • `AI Security` • `Shadow AI` • `Data Leakage Prevention` • `Supply Chain Security` • `Prompt Engineering`
-
----
-
 # 🚀 Featured Projects
 
 ## 🛡️ Yuno AI
