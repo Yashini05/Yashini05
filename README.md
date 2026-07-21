@@ -34,50 +34,115 @@ I enjoy transforming research ideas into production-ready applications that solv
 
 ---
 
-# 💡 Core Expertise
+# 🚀 Technology Stack
 
-### 🤖 Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Large Language Models (LLMs)
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI
-- Natural Language Processing (NLP)
-- AI Security
+## 🤖 AI & LLM Technologies
 
-### 💻 Software Engineering
-- Python
-- C#
-- FastAPI
-- REST API Development
-- Asynchronous Programming (AsyncIO)
-- Pydantic
-- Object-Oriented Programming (OOP)
-- Clean Architecture
+<p align="left">
 
-### ☁️ Cloud & DevOps
-- Azure AI
-- Docker
-- Git
-- GitHub
-- Linux
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 
-### 🗄️ Databases
-- SQL
-- SQLite
+<img src="https://img.shields.io/badge/Gemini-8E6BBE?style=for-the-badge&logo=google&logoColor=white"/>
 
----
+<img src="https://img.shields.io/badge/LangChain-0B4F4A?style=for-the-badge"/>
 
-# 🛠 Tech Stack
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black"/>
 
-<p align="center">
+<img src="https://img.shields.io/badge/RAG-7B2CBF?style=for-the-badge"/>
 
-<img src="https://skillicons.dev/icons?i=python,cs,fastapi,tensorflow,pytorch,docker,azure,git,github,mysql,sqlite,linux"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-6C63FF?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/MCP%20Protocol-000000?style=for-the-badge"/>
 
 </p>
 
 ---
+
+## 🧠 Machine Learning & Deep Learning
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch"/>
+
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-0096C7?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Deep%20Learning-512DA8?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/NLP-5B5BD6?style=for-the-badge"/>
+
+</p>
+
+---
+
+## 🧠 Vector Databases
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/ChromaDB-F97316?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/FAISS-2563EB?style=for-the-badge"/>
+
+</p>
+
+---
+
+## ⚙️ Backend Development
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=fastapi"/>
+
+<img src="https://img.shields.io/badge/REST%20API-0096C7?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/AsyncIO-6C63FF?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/OOP-5A189A?style=for-the-badge"/>
+
+</p>
+
+---
+
+## 💻 Programming Languages
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python,cs,java"/>
+
+</p>
+
+---
+
+## 🗄️ Databases
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
+
+</p>
+
+---
+
+## ☁️ Cloud & DevOps
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=azure,docker,git,github,linux"/>
+
+</p>
+
+---
+
+## 🛠️ Developer Tools
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=vscode,figma,postman"/>
+
+</p>
 
 # 🏆 Achievements
 
