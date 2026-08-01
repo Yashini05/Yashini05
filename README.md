@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner2.png.png" width="100%" alt="Yashini P Banner">
+<img src="bannner2.png.png" width="100%" alt="Yashini P Banner">
 
 # Hi 👋, I'm Yashini P
 
